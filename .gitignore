@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build
+dist/
+storybook-static/
+
+# local env
+.env
+.env.local
+
+# misc
+.DS_Store
+*.log
+
+# TypeScript
+*.tsbuildinfo
+
+# IDEs
+.vscode/
+.idea/
+
+# coverage/test
+coverage/
